@@ -1,0 +1,374 @@
+{
+ "dev": {
+  "ids": "e8c759c369c23e19b78d782d5c6cd2db1947acbc2e068034762672dae0512333",
+  "ledger": "40c79a745373f79cadad65e29e7be38cb3fba8ea4064d15447d052bad7cf01ab",
+  "n": 60
+ },
+ "dev_answers": [
+  3478,
+  "be8119b8acc0a861c5f0f2251197f1f2807cb6e8"
+ ],
+ "locks": {
+  "calibration.json": "eee59ff1d61d290fcf43d05379b8800a97b72020a2e8f5434ef01386afc262ab",
+  "confidence.py": "c9531d1e858b285c37b636e940d5d6d5f4495573231dafa70e512243e58e06bc",
+  "invert.py": "6239724fd3319c17ec3560ec705dbcd90ff4906aba2b4c0a4879ccd976f2bf29",
+  "requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3"
+ },
+ "revision": "1f0c22f34ede1c57dea3ca6ab28fa1e456cfeefc",
+ "source": "omniscale-ai/cascade-hunters",
+ "test": {
+  "ids": "507235c4ccfea7a2ffb4f7c1231f3a1f2fb578ab1f484aa122ade98fb8526088",
+  "ledger": "31ac46d78304f28ec4e9ef84031c9cdbb15bf4d6d4030e9767ab592213217150",
+  "n": 240
+ },
+ "theory": {
+  "theory/ipt/index.csv": [
+   5640,
+   "601f0c249f0c007d2acb7daa28c18d8bf62d2782"
+  ],
+  "theory/ipt/th1.00_w0.7_xi10_eps10.npz": [
+   1439304,
+   "5962354a0ad2f5529c7c57aff2975e59d2dd7c0f180158de4b0e425a8b72cc4b"
+  ],
+  "theory/ipt/th1.00_w0.7_xi10_eps4.npz": [
+   1473841,
+   "22f440e9caafa4d72bbaddbf9c0a629cf2bf78d5384c490b1126ee3654e1a571"
+  ],
+  "theory/ipt/th1.00_w0.7_xi10_eps6.npz": [
+   1404480,
+   "5ae0f23e9c07347071ffdb938aeddf377f136332ce8b34c5f0dc3acb608fe353"
+  ],
+  "theory/ipt/th1.00_w0.7_xi10_eps8.npz": [
+   1436283,
+   "685a47063a7b9b19b3d13aa116fa97b3218cffa7a49519c95d356061566ecdac"
+  ],
+  "theory/ipt/th1.00_w0.9_xi10_eps10.npz": [
+   1483455,
+   "c386b70e1947f22695c1a398cc9afd6530934ee26a906c4b718f430d324c7c6b"
+  ],
+  "theory/ipt/th1.00_w0.9_xi10_eps4.npz": [
+   1447777,
+   "14448919b77b8b45dfc68ab3a14e67d6b03f9a9a9c54d59f94b40880e6e018bc"
+  ],
+  "theory/ipt/th1.00_w0.9_xi10_eps6.npz": [
+   1484057,
+   "47bcbbc8fd87a1b74299f3c6a3b1a774b0a8affa3486cf1db3096da7aa3c0b93"
+  ],
+  "theory/ipt/th1.00_w0.9_xi10_eps8.npz": [
+   1483548,
+   "65f67f50b244b29f19393a9ae194212516f0a41d673029975376103874997d95"
+  ],
+  "theory/ipt/th1.00_xi10_eps10.npz": [
+   1479696,
+   "1f15b2c8f57086be1a8a64b1d18a21c853327e48c3c7722ce97693fc09405f6b"
+  ],
+  "theory/ipt/th1.00_xi10_eps4.npz": [
+   1479458,
+   "4fd0cccb79f4bf9b08c7a67523eeb33b61ed45faa22f2ec442973b7c29654d80"
+  ],
+  "theory/ipt/th1.00_xi10_eps5.npz": [
+   1480186,
+   "69d1e44020dc76022f2224847ed56bd0dc23682b8ec3d125ac7ec5f08d9db4f0"
+  ],
+  "theory/ipt/th1.00_xi10_eps6.npz": [
+   1480683,
+   "41f38188aa1f87b2e2056d7165f2f7162f1182db482db012d6ee69b2b3653688"
+  ],
+  "theory/ipt/th1.00_xi10_eps7.npz": [
+   1479751,
+   "26d732bcba1595fab5251c8ca4842dc03eb0578cd479a17d9e81b9f455b6656c"
+  ],
+  "theory/ipt/th1.00_xi10_eps8.npz": [
+   1478683,
+   "a46eabff5295ce2597cdae7e4aa27f9e3871586b6578e46ce891fd6838147f2b"
+  ],
+  "theory/ipt/th1.00_xi10_eps9.npz": [
+   1478785,
+   "07abfcfad9c585b0028222c2b70d24ab5e735e8b6e373602f9b3e23202fa2b3c"
+  ],
+  "theory/ipt/th1.02_w0.7_xi10_eps10.npz": [
+   1437940,
+   "fd04adfe055f497668109ef0efb3ce5decad062c3959a2728fce1d8e2a15d218"
+  ],
+  "theory/ipt/th1.02_w0.7_xi10_eps4.npz": [
+   1399634,
+   "d4cd131ebfe8b9f89775fe8d8f887b81d5b4fbc53aad138a1df4cc76b3e5229a"
+  ],
+  "theory/ipt/th1.02_w0.7_xi10_eps6.npz": [
+   1403030,
+   "51d128b0f820e5fa10719fb34dbbf682f2ab5a7ba9daf5e60caeeef07a0cef44"
+  ],
+  "theory/ipt/th1.02_w0.7_xi10_eps8.npz": [
+   1434994,
+   "3d557fa63d09ed71522821bce53f7a340de32f59ea1d74b37375d317f290dbbb"
+  ],
+  "theory/ipt/th1.02_w0.9_xi10_eps10.npz": [
+   1482341,
+   "a6d33bc775d656db68879515225c5e7492c1b812efd307cdde01bba64872e992"
+  ],
+  "theory/ipt/th1.02_w0.9_xi10_eps4.npz": [
+   1482187,
+   "f828557fdd91648741b07bf723aceb916eac843ece72cc6f1a0ecad65d1250c6"
+  ],
+  "theory/ipt/th1.02_w0.9_xi10_eps6.npz": [
+   1483093,
+   "fa7b170f00ccc439728bb88da38937bc9943aed6e0e3fda6a0e0edbe01335fc7"
+  ],
+  "theory/ipt/th1.02_w0.9_xi10_eps8.npz": [
+   1482644,
+   "8861c6e88bddacceb543762b11cabda5d139ee9c187cdfcd42d854ab23cf0224"
+  ],
+  "theory/ipt/th1.02_xi10_eps10.npz": [
+   1442042,
+   "f70b7d629ad0d42fe5dd7a5ab6dbc007f379ef4f4ee31350d3e1bc2b3a16338d"
+  ],
+  "theory/ipt/th1.02_xi10_eps4.npz": [
+   1441926,
+   "4f61cd49c1500cba4d894b75fbbde03aeff38e3f3bcbdb683e1affb5319e2448"
+  ],
+  "theory/ipt/th1.02_xi10_eps5.npz": [
+   1442704,
+   "d3764fed79b44bf3ff1a7eef2e1ca0c59b3f46650d28c0673c70715024433a42"
+  ],
+  "theory/ipt/th1.02_xi10_eps6.npz": [
+   1479008,
+   "b8422bd9a758331fcaf609c01867551cc708d923afe1e3a3eefc2b41b5ea46cd"
+  ],
+  "theory/ipt/th1.02_xi10_eps7.npz": [
+   1478238,
+   "d0f3c3aa9f61c6ccd7a089aeff8342cc981483dd9937e3ac03cd21f8aaeb66f6"
+  ],
+  "theory/ipt/th1.02_xi10_eps8.npz": [
+   1476554,
+   "bc4de1fedae46049bce01f268c5d7908e839ef2792e2e80df9f9f442976703b9"
+  ],
+  "theory/ipt/th1.02_xi10_eps9.npz": [
+   1441267,
+   "7feba47af25a6b54a756eeab4501191f3c94ab3c4fa5264703e5c5ee60e74edc"
+  ],
+  "theory/ipt/th1.04_w0.7_xi10_eps10.npz": [
+   1436109,
+   "f9fd29014460fc9b53a8afc0fc1cffc1770f88d7a0f6d2f98f2529f41621ad27"
+  ],
+  "theory/ipt/th1.04_w0.7_xi10_eps4.npz": [
+   1397679,
+   "e74cd669be6ec9d5cf592fb0692c03f3e514b438415e5c957c7c2ed60cd4aece"
+  ],
+  "theory/ipt/th1.04_w0.7_xi10_eps6.npz": [
+   1401139,
+   "4934f332f94a4bc6be43e19cee9d06ee5cdbb548e77dcb0f0655a7bf50bb4f10"
+  ],
+  "theory/ipt/th1.04_w0.7_xi10_eps8.npz": [
+   1433056,
+   "008d599e2af92a8f729b17dfc3e1e8bddd405c167c7a00a9914c653e39da932a"
+  ],
+  "theory/ipt/th1.04_w0.9_xi10_eps10.npz": [
+   1481016,
+   "4d97c6790ca24f0a4090fa566175fef55b82b748f965a8fefe0ac6dbdb0e31e9"
+  ],
+  "theory/ipt/th1.04_w0.9_xi10_eps4.npz": [
+   1408864,
+   "2196b64b043199bff9be5bdf672041a0cdb9185c669bdfce0b7f52cbbddca745"
+  ],
+  "theory/ipt/th1.04_w0.9_xi10_eps6.npz": [
+   1446277,
+   "74233e8dbc0b9d4ec476fa850a30485d6ea5602168d35ce44e5117aff5f252cf"
+  ],
+  "theory/ipt/th1.04_w0.9_xi10_eps8.npz": [
+   1445366,
+   "1b91186a3779274ac7dc87d60033766cd35bf0d103c943534be40da37f7c49ba"
+  ],
+  "theory/ipt/th1.04_xi10_eps10.npz": [
+   1440759,
+   "f1049db5e8bfc1c9a94754341cd7e52197e5cbf1c1e860a14886080c363460f6"
+  ],
+  "theory/ipt/th1.04_xi10_eps4.npz": [
+   1440042,
+   "b28f1674d7d19814f9db3fc526825a3542464a76fceb4007fded281b17891ebc"
+  ],
+  "theory/ipt/th1.04_xi10_eps5.npz": [
+   1477788,
+   "187a3881955ade9061b83c17ada13e98d02c7bb205483090e5936617517784c7"
+  ],
+  "theory/ipt/th1.04_xi10_eps6.npz": [
+   1478002,
+   "59924cc38d313bfe01795e4eb89e033aa6642167babb4d35fc0f52e6c3a7afef"
+  ],
+  "theory/ipt/th1.04_xi10_eps7.npz": [
+   1441113,
+   "b090adf47344ceb3a64b7f6ada5813b75f3c737c1693d768bca4ba9806352a89"
+  ],
+  "theory/ipt/th1.04_xi10_eps8.npz": [
+   1439201,
+   "b44d26098c51f4baf06a348bab352b5e29b8683aa6a390bbc30a9780b9e3ee47"
+  ],
+  "theory/ipt/th1.04_xi10_eps9.npz": [
+   1439611,
+   "11c86845e581fb39effb3ef1f704cc48f8ed73716c1d58c0b38afc531995f223"
+  ],
+  "theory/ipt/th1.06_w0.7_xi10_eps10.npz": [
+   1434445,
+   "1aa1b9c8ee16a1eeb7582800b34b328849714149758b2e82e26abde8e027624f"
+  ],
+  "theory/ipt/th1.06_w0.7_xi10_eps4.npz": [
+   1360108,
+   "7a9541251330cd7fb9f8221d83f32725c2ae93875b460c17d97d61554367899e"
+  ],
+  "theory/ipt/th1.06_w0.7_xi10_eps6.npz": [
+   1399546,
+   "5b764753ac51fd515bcd818563086fa4c9f218704bcd53727374a799bfbdfc69"
+  ],
+  "theory/ipt/th1.06_w0.7_xi10_eps8.npz": [
+   1431604,
+   "d2e6e2a3593c794b627fc9483603a21b74a748a0cb769e2d784d64291127defe"
+  ],
+  "theory/ipt/th1.06_w0.9_xi10_eps10.npz": [
+   1479418,
+   "208d601e850f9285f1c74aa516a19795fa278fb9497e354cb3a8caa54c6ff87a"
+  ],
+  "theory/ipt/th1.06_w0.9_xi10_eps4.npz": [
+   1479654,
+   "5831a442081c89dd02e0571a0189abdbeae5d467bd298bc9cfa9ad2d2b6db8a0"
+  ],
+  "theory/ipt/th1.06_w0.9_xi10_eps6.npz": [
+   1445114,
+   "1a930f3573eb912028312f6c68a797a6844ec3c22b838729bdb6e0e5b784f170"
+  ],
+  "theory/ipt/th1.06_w0.9_xi10_eps8.npz": [
+   1443543,
+   "4956dda52771a2a9d9a6c37638c54a5e96e2fe843a7162b229d265cdfae79420"
+  ],
+  "theory/ipt/th1.06_xi10_eps10.npz": [
+   1440241,
+   "6b63bf4899ed240bdc25e84586fbc8487056bc93609f5d77b259defad585807c"
+  ],
+  "theory/ipt/th1.06_xi10_eps4.npz": [
+   1473732,
+   "7ea0f0e23a4420477ac8edfb3ee8a51456a8018985277e1901e8e0b954186895"
+  ],
+  "theory/ipt/th1.06_xi10_eps5.npz": [
+   1440104,
+   "54b99deb00e8d7f440dbbab90ed66ce2c93e2ebf7c19ee116361c5451d85dc2e"
+  ],
+  "theory/ipt/th1.06_xi10_eps6.npz": [
+   1404996,
+   "32cdb2759ce01fb290e89bfacbf8e7aa4be0b06f32643210275c59fe45d5ec58"
+  ],
+  "theory/ipt/th1.06_xi10_eps7.npz": [
+   1439724,
+   "8c997356a0325ecf3a12717f5e01bb2522b4049eb90552291feb81759f96f4b9"
+  ],
+  "theory/ipt/th1.06_xi10_eps8.npz": [
+   1438321,
+   "71a2015f764e5c7ea9de288ad0c189d9a859db758f17fb4d07707de641db86e5"
+  ],
+  "theory/ipt/th1.06_xi10_eps9.npz": [
+   1439179,
+   "26d0dde63035af5692421592217d5a74ff85f192830ce9b678c9f7253d0f0a41"
+  ],
+  "theory/ipt/th1.08_w0.7_xi10_eps10.npz": [
+   1433233,
+   "e58bef6f74abc671c3432598028203a924597ff5b39101b28fceb01a136a6214"
+  ],
+  "theory/ipt/th1.08_w0.7_xi10_eps4.npz": [
+   1393980,
+   "faf3d0a4b71cf27aa3303399450c9f25dc26663e413b57e87410fd8808a11417"
+  ],
+  "theory/ipt/th1.08_w0.7_xi10_eps6.npz": [
+   1398277,
+   "5b75278a68d7036889eb7cb6635c6e84a15b61c402ac0eabc9585e6878047a6b"
+  ],
+  "theory/ipt/th1.08_w0.7_xi10_eps8.npz": [
+   1430344,
+   "2765d95a6ddfc1396fdd67a212f57f0d90a7687017b74bc5e50f4af35f84eca3"
+  ],
+  "theory/ipt/th1.08_w0.9_xi10_eps10.npz": [
+   1478461,
+   "1d1bf167355c16bafa9edee29d828406061df76b1e1fda4a9e4fd9f42ca0e25f"
+  ],
+  "theory/ipt/th1.08_w0.9_xi10_eps4.npz": [
+   1406859,
+   "1dc31116b8998518930c6e36cdbf2d9d8bc1768c6d53588c09cc2c19c4117c3c"
+  ],
+  "theory/ipt/th1.08_w0.9_xi10_eps6.npz": [
+   1408041,
+   "9e49eec8ccde1f050b3e5856fe5fa54d7be03ef5e03ff6a43ed603326fdedfe7"
+  ],
+  "theory/ipt/th1.08_w0.9_xi10_eps8.npz": [
+   1477873,
+   "e1381b65aff16353c07176250d0101d17bb07b9a76a2f2deac8fe234b1984908"
+  ],
+  "theory/ipt/th1.08_xi10_eps10.npz": [
+   1439330,
+   "5d23df6f9274483220e2ac1450e7bd46c924386bf2f73896ca213de580b8aa93"
+  ],
+  "theory/ipt/th1.08_xi10_eps4.npz": [
+   1400655,
+   "8e4d0ee99f5c40972d3787b662dbbe12ee1901206ff191aaace2cdca0e2cbfa4"
+  ],
+  "theory/ipt/th1.08_xi10_eps5.npz": [
+   1402711,
+   "cf0ea5fa544fb7f14082be75a0fe6ee797f095bd6b80f089999ecea55727e65f"
+  ],
+  "theory/ipt/th1.08_xi10_eps6.npz": [
+   1403840,
+   "3e6033de3ea87ea598c09796e52489366922cce6f8a913cca0a75a58969630c0"
+  ],
+  "theory/ipt/th1.08_xi10_eps7.npz": [
+   1438543,
+   "7b23ed416921c5a6c3c2dc33ddb965e10b3c211e486130c665899a2cc85be646"
+  ],
+  "theory/ipt/th1.08_xi10_eps8.npz": [
+   1437117,
+   "39181e6eadc0ddc8fc71af3c1213b1fd2afecda61f630ca95bc1ed6d8cf61c91"
+  ],
+  "theory/ipt/th1.08_xi10_eps9.npz": [
+   1438067,
+   "ac59220651ab23daae33966f97896b6bf129d26388451e1f7fe66479586027ba"
+  ],
+  "theory/ipt/th1.10_w0.9_xi10_eps10.npz": [
+   1405261,
+   "a8e11221b0bb3c1b0ada763a629f7d33b45e1aae713e3b49e7553da6b6fe0f1f"
+  ],
+  "theory/ipt/th1.10_w0.9_xi10_eps4.npz": [
+   1441225,
+   "b6f17a419d5a5b32fdeaee83ac72c63f77beae18e1343de36c569bfd78e6858a"
+  ],
+  "theory/ipt/th1.10_w0.9_xi10_eps6.npz": [
+   1407127,
+   "f1bb3560ab09ae1ac7b45400f042711439c22a462f4272c9c3f976d03fb851a4"
+  ],
+  "theory/ipt/th1.10_w0.9_xi10_eps8.npz": [
+   1440785,
+   "8a236702eea7a6e0d57520d4f0c926f5d2f59f459a11ac27d8ff0203ac76a02f"
+  ],
+  "theory/ipt/th1.10_xi10_eps10.npz": [
+   1437782,
+   "162435f9e9d9745c0b7e595128aac5aa1732b27c752bd775b192b615f044b8cf"
+  ],
+  "theory/ipt/th1.10_xi10_eps4.npz": [
+   1362729,
+   "ab832a8507f7c0669e04691ff9617a34d1acbf03c09e3f9d31fc6b23c328e18c"
+  ],
+  "theory/ipt/th1.10_xi10_eps5.npz": [
+   1400655,
+   "a9397036eeca68ce4aaae3686dd2cd4b4c95a9d5daf786671a8dd67a13e0a5cd"
+  ],
+  "theory/ipt/th1.10_xi10_eps6.npz": [
+   1438005,
+   "28e001c363a12e3f18583788ee8fc9ab049c866c82e8c944ad5b74a4c2609783"
+  ],
+  "theory/ipt/th1.10_xi10_eps7.npz": [
+   1436911,
+   "4baf3fcdf72ee56ac24229e6c9043d88882a420f553d876754ac29d4ece3162f"
+  ],
+  "theory/ipt/th1.10_xi10_eps8.npz": [
+   1435402,
+   "97d6a4acc5e000607664a8595a51d57ba6cac04536a18e1739b4f1a68f2a6556"
+  ],
+  "theory/ipt/th1.10_xi10_eps9.npz": [
+   1435722,
+   "5712a856b882214d0c949336934348be86effd64e5756fee244f3a7eb25887d9"
+  ]
+ }
+}
